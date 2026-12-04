@@ -1,0 +1,7 @@
+{
+  "algorithm": "Ed25519",
+  "bundle": "ksr21-supreme-meta-improver-2026-12-02",
+  "merkle_root": "ba197a2f8fb6ae11370533c86d58398afdaa8caa963f933a19a1adaf1b011b40",
+  "pubkey_hex": "19869e65aa7309bde33f2e021588f02fead24e9bc3c2c65c6d87e651706d22cb",
+  "signature_hex": "bef66ed6f3a2d753428a369e75f62b54e502c6385e6638ff31d080c7a1fb27388e38543e4fa34bf0f88d69cf714bce967cdc65511be4eaab45d4534f21682201"
+}

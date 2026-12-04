@@ -1,0 +1,47 @@
+{
+  "schema": "cain42.ksr21.publication-verification.v1",
+  "seal": "OMEGA-000001639",
+  "checked_at": "2026-12-02T11:32:16Z",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "bundle": "https://clawx.click/evidence/ksr21-supreme-meta-improver-2026-12-02/",
+  "surfaces": {
+    "cainstudio.online": {
+      "home_block": true,
+      "page": 200,
+      "paper": 200,
+      "canonical_paper_mentions": 3,
+      "snapshot": 200
+    },
+    "mcpgate.online": {
+      "home_block": true,
+      "page": 200,
+      "paper": 200,
+      "canonical_paper_mentions": 3,
+      "snapshot": 200
+    },
+    "clawx.click": {
+      "home_block": true,
+      "page": 200,
+      "paper": 200,
+      "canonical_paper_mentions": 3,
+      "snapshot": 200
+    },
+    "huggingface": {
+      "home_block": true,
+      "page": 200,
+      "pdf": 200,
+      "commit": "d042682627b97e5e2299226c99870ddcd35bd510"
+    }
+  },
+  "verifier": {
+    "ok": true,
+    "checks": 100,
+    "passed": 100
+  },
+  "tamper": {
+    "rejected": 10,
+    "total": 10
+  },
+  "external_reproductions": 0,
+  "note": "Live checks at the recorded time. Homepage blocks are pinned by cron because concurrent publishers rewrite index.html."
+}

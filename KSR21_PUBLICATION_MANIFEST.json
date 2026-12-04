@@ -1,0 +1,27 @@
+{
+  "schema": "cain42.ksr21.publication-manifest.v1",
+  "bundle": "ksr21-supreme-meta-improver-2026-12-02",
+  "seal": "OMEGA-000001639",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "written_at": "2026-12-02T11:30:16Z",
+  "files": {
+    "/root/cain-studio-platform/platform-gateway/frontend/ksr21.html": "0a75e5eb643bd4f9dc09ef5a9c11ea2734e763fefb38a0ba36eb0412dea2daac",
+    "/root/cain-studio-platform/platform-gateway/frontend/paper-ksr21.html": "3cc3262ca3214e5ef787704740567f4b15c1e9f44b7a1f3ed562cea9c8b1edfe",
+    "/root/cain-studio-platform/platform-gateway/frontend/paper-ksr21-reproduce.html": "150bbf0ea57fb6a8ed9bc822663b492a9a16ac468cc5625b289c52d58a94e46f",
+    "/root/cain-studio-platform/platform-gateway/frontend/paper-ksr21.pdf": "eee20d53498ecf0ce5941940fc59f3f751d5a12efac9f7bcc0167ecf587985c1",
+    "/root/cain-studio-platform/platform-gateway/frontend/index.html": "b819c4c2fc5d3a1c43bca6031475fb3a1d6e115881cfa4f8d22e576e8c27c629",
+    "/root/cain-studio-platform/clawx-site/ksr21.html": "0a75e5eb643bd4f9dc09ef5a9c11ea2734e763fefb38a0ba36eb0412dea2daac",
+    "/root/cain-studio-platform/clawx-site/paper-ksr21.html": "3cc3262ca3214e5ef787704740567f4b15c1e9f44b7a1f3ed562cea9c8b1edfe",
+    "/root/cain-studio-platform/clawx-site/paper-ksr21-reproduce.html": "150bbf0ea57fb6a8ed9bc822663b492a9a16ac468cc5625b289c52d58a94e46f",
+    "/root/cain-studio-platform/clawx-site/paper-ksr21.pdf": "eee20d53498ecf0ce5941940fc59f3f751d5a12efac9f7bcc0167ecf587985c1",
+    "/root/cain-studio-platform/clawx-site/index.html": "254d2095e93cc7a4a1d4379af08d44fa010f116363d13d373efff9086585081c",
+    "/root/cain-studio-platform/integrations/huggingface-space/ksr21.html": "0a75e5eb643bd4f9dc09ef5a9c11ea2734e763fefb38a0ba36eb0412dea2daac",
+    "/root/cain-studio-platform/integrations/huggingface-space/paper-ksr21.html": "3cc3262ca3214e5ef787704740567f4b15c1e9f44b7a1f3ed562cea9c8b1edfe",
+    "/root/cain-studio-platform/integrations/huggingface-space/paper-ksr21-reproduce.html": "150bbf0ea57fb6a8ed9bc822663b492a9a16ac468cc5625b289c52d58a94e46f",
+    "/root/cain-studio-platform/integrations/huggingface-space/paper-ksr21.pdf": "eee20d53498ecf0ce5941940fc59f3f751d5a12efac9f7bcc0167ecf587985c1",
+    "/root/cain-studio-platform/integrations/huggingface-space/index.html": "1082d7fb3b9014c0c6cb32d0f3d970691825fe85a610725158285c534009b6d8",
+    "/root/cain-studio-platform/clawx-site/rsi-squares.json": "b9741ccc0c7b9fe8970cf245c486dc553720c00a440ab8de824b00ac30f3c1f3"
+  },
+  "file_count": 16,
+  "external_reproductions": 0
+}

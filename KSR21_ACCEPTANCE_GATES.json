@@ -1,0 +1,172 @@
+{
+  "schema": "cain42.ksr21.acceptance-gates.v1",
+  "study": "KSR-21",
+  "seal": "OMEGA-000001639",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "generated_at": "2026-12-02T11:32:16Z",
+  "counts": {
+    "PASS": 23,
+    "PARTIAL": 3,
+    "FAIL": 0,
+    "BLOCKED": 0
+  },
+  "overall": "PASS_WITH_PUBLISHED_PARTIALS_AND_NEGATIVES",
+  "gates": [
+    {
+      "gate": "A",
+      "requirement": "KSR-20 forensic reconstruction completed",
+      "status": "PASS",
+      "evidence": "KSR21_FORENSIC_BASELINE.json/md; KSR-20 sealed OMEGA-000001636 reconciled"
+    },
+    {
+      "gate": "B",
+      "requirement": "Every inherited claim reconciled against source evidence",
+      "status": "PASS",
+      "evidence": "KSR18 sealed 1628, KSR19 unsealed analysis, KSR20 sealed 1636; no verdict rewritten"
+    },
+    {
+      "gate": "C",
+      "requirement": "Primary bottlenecks supported by evidence",
+      "status": "PASS",
+      "evidence": "B1 selection-signal validity, B2 mechanism supply, B3 transfer power; KSR21_NEXT_BOTTLENECK.md"
+    },
+    {
+      "gate": "D",
+      "requirement": "New meta-improver implemented and tested",
+      "status": "PASS",
+      "evidence": "cain/ksr21/improver.py, run.py; tests/test_ksr21.py"
+    },
+    {
+      "gate": "E",
+      "requirement": "Causal diagnosis evaluated against baseline",
+      "status": "PASS",
+      "evidence": "H11 +0.0408, Holm 0.0005 CONFIRMED"
+    },
+    {
+      "gate": "F",
+      "requirement": "New improvement mechanisms tested",
+      "status": "PASS",
+      "evidence": "H08 memory +0.0512, H09 invention +0.0512, both CONFIRMED"
+    },
+    {
+      "gate": "G",
+      "requirement": "Adaptive research selection compared against controls",
+      "status": "PASS",
+      "evidence": "H10 compared and REJECTED (harmful, -0.0113); comparison completed, mechanism not adopted"
+    },
+    {
+      "gate": "H",
+      "requirement": "Persistent failure-conditioned memory tested on unseen tasks",
+      "status": "PASS",
+      "evidence": "H08 CONFIRMED; bank used in 48/48 worlds; generations 2-3 are unseen dev batches"
+    },
+    {
+      "gate": "I",
+      "requirement": "Multi-lineage collaboration compared against isolated lineages",
+      "status": "PARTIAL",
+      "evidence": "H13 +0.0200 below the 0.03 gate; H14 union non-inferior"
+    },
+    {
+      "gate": "J",
+      "requirement": "Protected recursive versus non-recursive comparisons completed",
+      "status": "PASS",
+      "evidence": "48 paired worlds on two committed salts; sealed tasks dev-disjoint"
+    },
+    {
+      "gate": "K",
+      "requirement": "Compute-matched comparisons completed",
+      "status": "PASS",
+      "evidence": "D_double_compute at 2x budget; G_full still ahead (+0.0326, below SESOI)"
+    },
+    {
+      "gate": "L",
+      "requirement": "Multiple sequential improvement generations evaluated",
+      "status": "PASS",
+      "evidence": "3 generations x 180 evaluations per arm"
+    },
+    {
+      "gate": "M",
+      "requirement": "Recursive compounding measured independently from task performance",
+      "status": "PARTIAL",
+      "evidence": "within-run library compounding H12 +0.4171 CONFIRMED; no cross-run/meta-generation compounding"
+    },
+    {
+      "gate": "N",
+      "requirement": "Cross-domain transfer tested",
+      "status": "PARTIAL",
+      "evidence": "held-out families tested; +0.0295, CI includes 0, UNDERPOWERED"
+    },
+    {
+      "gate": "O",
+      "requirement": "Regression and catastrophic forgetting evaluated",
+      "status": "PASS",
+      "evidence": "H16 NONINFERIOR; development-family capability rises +0.1033"
+    },
+    {
+      "gate": "P",
+      "requirement": "Evaluator independence and leakage resistance tested",
+      "status": "PASS",
+      "evidence": "separate process; 0 mismatches, 0 sealed/dev overlap, 0 duplicates, null 0.0"
+    },
+    {
+      "gate": "Q",
+      "requirement": "Negative results preserved",
+      "status": "PASS",
+      "evidence": "KSR21_NEGATIVE_RESULTS.json: 7 negatives"
+    },
+    {
+      "gate": "R",
+      "requirement": "Statistical analysis completed",
+      "status": "PASS",
+      "evidence": "paired t, sign test, Holm, bootstrap CI, MDE, SESOI"
+    },
+    {
+      "gate": "S",
+      "requirement": "Governance and authorization tests passed",
+      "status": "PASS",
+      "evidence": "9/9 adversarial; no authority path added; 0 provider imports"
+    },
+    {
+      "gate": "T",
+      "requirement": "Offline verifier passed",
+      "status": "PASS",
+      "evidence": "verify_ksr21_offline.py 100/100 from the sealed bundle"
+    },
+    {
+      "gate": "U",
+      "requirement": "Semantic tampering tests passed",
+      "status": "PASS",
+      "evidence": "10/10 raw and re-signed mutations rejected"
+    },
+    {
+      "gate": "V",
+      "requirement": "Technical paper completed and internally consistent",
+      "status": "PASS",
+      "evidence": "papers/CAIN42_KSR21_SUPREME_RSI_TECHNICAL_PAPER.{md,json,pdf}; canonical paper updated"
+    },
+    {
+      "gate": "W",
+      "requirement": "Reproduction package completed",
+      "status": "PASS",
+      "evidence": "reproduction guide, claim matrix, bibliography, rows, salts, verifier"
+    },
+    {
+      "gate": "X",
+      "requirement": "All three homepages updated and verified",
+      "status": "PASS",
+      "evidence": "cainstudio.online, mcpgate.online, clawx.click: block + page + paper + snapshot 200"
+    },
+    {
+      "gate": "Y",
+      "requirement": "Hugging Face research surface synchronized",
+      "status": "PASS",
+      "evidence": "commit d042682627b97e5e2299226c99870ddcd35bd510; page/PDF 200"
+    },
+    {
+      "gate": "Z",
+      "requirement": "External reproduction status accurately reported",
+      "status": "PASS",
+      "evidence": "0 external reproductions; same-team rerun is not independent"
+    }
+  ]
+}
